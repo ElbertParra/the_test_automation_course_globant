@@ -1,1 +1,53 @@
 Hello World
+Microsoft Windows [Version 10.0.26100.7092]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\elbert.parra>cd Desktop
+
+C:\Users\elbert.parra\Desktop>cd the_test_automation_course
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course>git clone https://github.com/ElbertParra/the_test_automation_course_globant.git
+Cloning into 'the_test_automation_course_globant'...
+warning: You appear to have cloned an empty repository.
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course>cd the_test_automation_course
+The system cannot find the path specified.
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course> cd the_test_automation_course
+The system cannot find the path specified.
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course>cd the_test_automation_course_globant
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course\the_test_automation_course_globant>git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        test.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course\the_test_automation_course_globant>git add test.txt
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course\the_test_automation_course_globant>git commit - m "Add test.txt with Hello World"
+error: pathspec '-' did not match any file(s) known to git
+error: pathspec 'm' did not match any file(s) known to git
+error: pathspec 'Add test.txt with Hello World' did not match any file(s) known to git
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course\the_test_automation_course_globant>git commit -m "Add test.txt with Hello World"
+[main (root-commit) 1838f1a] Add test.txt with Hello World
+ 1 file changed, 1 insertion(+)
+ create mode 100644 test.txt
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course\the_test_automation_course_globant>git push origin main
+info: please complete authentication in your browser...
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 240 bytes | 60.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/ElbertParra/the_test_automation_course_globant.git
+ * [new branch]      main -> main
+
+C:\Users\elbert.parra\Desktop\the_test_automation_course\the_test_automation_course_globant>
